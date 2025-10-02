@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bahria University — Clone</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top small links -->
+  <div class="top-bar">
+    <div class="container">
+      <ul class="top-links">
+        <li><a href="#">Students</a></li>
+        <li><a href="#">Alumni</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Webmail</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <img src="images/bu-logo.png" alt="Bahria University Logo" />
+      </div>
+
+      <!-- checkbox hack for mobile -->
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-btn" aria-hidden="true">&#9776;</label>
+
+      <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="has-dropdown"><a href="#">About</a>
+            <ul class="dropdown">
+              <li><a href="#">Mission & Vision</a></li>
+              <li><a href="#">Leadership</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown"><a href="#">Academics</a>
+            <ul class="dropdown">
+              <li><a href="#">Programs</a></li>
+              <li><a href="#">Departments</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="#">Research</a></li>
+          <li><a href="#">Campuses</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="cta">
+        <a href="#apply-modal" class="btn">Apply Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero with overlay -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image: url('images/campus-hero.jpg')"></div>
+    <div class="hero-content container">
+      <h1>Excellence in Education, Research & Innovation</h1>
+      <p>Multi-campus university with contemporary programs and strong industry links.</p>
+      <div class="hero-actions">
+        <a href="#programs" class="btn">Explore Programs</a>
+        <a href="#apply-modal" class="btn btn-outline">Online Apply</a>
+      </div>
+      <div class="hero-ann">
+        <marquee behavior="scroll" direction="left">Admissions Open — Fall 2025 | Last date: 30th Sept — Click Apply Now</marquee>
+      </div>
+    </div>
+  </section>
+
+  <!-- Announcements / News -->
+  <section class="announcements container">
+    <h2>Latest News & Announcements</h2>
+    <div class="news-grid">
+      <article class="news-card">
+        <img src="images/news-1.jpg" alt="Convocation news" />
+        <div class="news-body">
+          <time datetime="2025-07-01">01 Jul 2025</time>
+          <h3>21st Convocation Held Successfully</h3>
+          <p>Distinguished guests attended and degrees awarded to graduates.</p>
+          <a href="#">Read more</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="images/research-1.jpg" alt="Research news" />
+        <div class="news-body">
+          <time datetime="2025-06-20">20 Jun 2025</time>
+          <h3>New Maritime Tech Park Launched</h3>
+          <p>Collaboration with industry partners for maritime R&D.</p>
+          <a href="#">Read more</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="images/event-1.jpg" alt="Event" />
+        <div class="news-body">
+          <time datetime="2025-05-18">18 May 2025</time>
+          <h3>International Conference on AI</h3>
+          <p>Speakers from 10 countries join the conference.</p>
+          <a href="#">Read more</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Programs Grid -->
+  <section id="programs" class="programs container">
+    <h2>Popular Programs</h2>
+    <div class="program-grid">
+      <div class="program">
+        <img src="images/program-cs.jpg" alt="Computer Science" />
+        <h3>BSc Computer Science</h3>
+        <p>Strong curriculum & labs for software engineering, AI, and networks.</p>
+      </div>
+      <div class="program">
+        <img src="images/program-bba.jpg" alt="BBA" />
+        <h3>BBA</h3>
+        <p>Business and entrepreneurship programs with internships.</p>
+      </div>
+      <div class="program">
+        <img src="images/campus-isl.jpg" alt="Campus" />
+        <h3>Engineering</h3>
+        <p>Multiple engineering disciplines with accredited labs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campuses -->
+  <section class="campuses container">
+    <h2>Our Campuses</h2>
+    <div class="campus-grid">
+      <figure class="campus-card">
+        <img src="images/campus-isl.jpg" alt="Islamabad Campus" />
+        <figcaption>Islamabad Campus</figcaption>
+      </figure>
+      <figure class="campus-card">
+        <img src="images/campus-karachi.jpg" alt="Karachi Campus" />
+        <figcaption>Karachi Campus</figcaption>
+      </figure>
+      <figure class="campus-card">
+        <img src="images/campus-hero.jpg" alt="Other Campus" />
+        <figcaption>Other Campus</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Research + CSS-only Events Carousel -->
+  <section class="research container">
+    <div class="research-left">
+      <h2>Research & Innovation</h2>
+      <p>Faculty and students collaborate with industry on applied research.</p>
+      <a href="#" class="btn">Read Research</a>
+    </div>
+    <div class="carousel">
+      <!-- radio inputs -->
+      <input type="radio" name="slides" id="s1" checked>
+      <input type="radio" name="slides" id="s2">
+      <input type="radio" name="slides" id="s3">
+      <div class="slides">
+        <div class="slide" style="background-image: url('images/event-1.jpg')">
+          <div class="slide-caption">AI Conference — June 2025</div>
+        </div>
+        <div class="slide" style="background-image: url('images/research-1.jpg')">
+          <div class="slide-caption">Maritime Tech Park</div>
+        </div>
+        <div class="slide" style="background-image: url('images/campus-hero.jpg')">
+          <div class="slide-caption">Campus Life</div>
+        </div>
+      </div>
+      <div class="dots">
+        <label for="s1"></label>
+        <label for="s2"></label>
+        <label for="s3"></label>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal / Apply Now (CSS :target) -->
+  <div id="apply-modal" class="modal">
+    <div class="modal-content">
+      <a href="#" class="modal-close" aria-label="Close">&times;</a>
+      <h2>Apply Online — Quick Form</h2>
+      <form class="apply-form" action="#" method="post">
+        <label>Full Name <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Program
+          <select name="program">
+            <option>BSc Computer Science</option>
+            <option>BBA</option>
+            <option>Engineering</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="col">
+        <h4>About</h4>
+        <p>Shangrila Road, E-8, Islamabad</p>
+      </div>
+      <div class="col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="#">Programs</a></li>
+          <li><a href="#">Research</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h4>Contact</h4>
+        <p>Phone: +92 51 9260002</p>
+        <p>Email: info@bahria.edu.pk</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Bahria University — Clone. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
